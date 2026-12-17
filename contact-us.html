@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+</head>
+<body>
+    <nav class="navbar px-5 py-4" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item px-5" href="#" aria-label="Bulma home">
+                <img src="https://bulma.io/assets/images/bulma-logo.png" alt="Bulma" width="145">
+            </a>
+        </div>
+        <div class="navbar-menu is-active">
+            <div class="navbar-end">
+                <a class="navbar-item px-4" href="#">Home</a>
+                <a class="navbar-item px-4" href="#fruits">Fruits</a>
+                <a class="navbar-item px-4" href="#services">Services</a>
+                <a class="navbar-item px-4" href="#contact">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero is-fullheight-with-navbar" id="contact">
+        <div class="hero-body p-0">
+            <div class="columns is-gapless is-vcentered is-flex-grow-1">
+                <section class="column is-5 py-6 pr-6">
+                    <div class="ml-6">
+                        <h1 class="title is-2 has-text-weight-bold">Contact Us</h1>
+                        <form>
+                            <div class="field">
+                                <div class="control">
+                                    <input class="input is-static" type="text" id="name" name="name" placeholder="Name" aria-label="Your name">
+                                </div>
+                                <hr class="has-background-black my-0">
+                            </div>
+                            <div class="field">
+                                <div class="control">
+                                    <input class="input is-static" type="tel" id="phone" name="phone" placeholder="Phone number" aria-label="Your phone number">
+                                </div>
+                                <hr class="has-background-black my-0">
+                            </div>
+                            <div class="field">
+                                <div class="control">
+                                    <input class="input is-static" type="email" id="email" name="email" placeholder="Email" aria-label="Your email address">
+                                </div>
+                                <hr class="has-background-black my-0">
+                            </div>
+                            <div class="field">
+                                <div class="control">
+                                    <textarea class="textarea is-static" id="message" name="message" placeholder="Message" aria-label="Write your message"></textarea>
+                                </div>
+                                <hr class="has-background-black my-0">
+                            </div>
+                        </form>
+                    </div>
+                </section>
+                <div class="column is-7 is-flex is-justify-content-flex-end is-align-items-center">
+                    <img src="orange-dish.png" alt="Orange slices arranged on a plate" height="600">
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
